@@ -5,15 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Astronomia</title>
 <style>
-body { margin: 0; font-family: Arial, sans-serif; }
-header { background-color: lightblue; padding: 20px; }
-nav { background-color: lightgray; padding: 15px; }
-main { background-color: white; padding: 20px; min-height: 200px; }
-footer { background-color: gray; padding: 20px; }
-.bloco-footer { padding: 15px; margin: 10px; }
-#bloco1 { background-color: lightcoral; }
-#bloco2 { background-color: lightgreen; }
-#bloco3 { background-color: lightyellow; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+header {
+  background-color: lightblue;
+  padding: 20px;
+}
+nav {
+  background-color: lightgray;
+  padding: 15px;
+}
+main {
+  background-color: white;
+  padding: 20px;
+  min-height: 200px;
+}
+footer {
+  background-color: gray;
+  padding: 20px;
+}
+.bloco-footer {
+  padding: 15px;
+  margin: 10px;
+}
+#bloco1 {
+  background-color: lightcoral;
+}
+#bloco2 {
+  background-color: lightgreen;
+}
+#bloco3 {
+  background-color: lightyellow;
+}
 </style>
 </head>
 <body>
@@ -29,86 +54,121 @@ footer { background-color: gray; padding: 20px; }
   <!-- O JavaScript criará os elementos aqui -->
 </main>
 <footer>
-  <div class="bloco-footer" id="bloco1"><p>Primeira div do footer</p></div>
-  <div class="bloco-footer" id="bloco2"><p>Segunda div do footer</p></div>
-  <div class="bloco-footer" id="bloco3"><p>Terceira div do footer</p></div>
+  <div class="bloco-footer" id="bloco1">
+    <p>Primeira div do footer</p>
+  </div>
+  <div class="bloco-footer" id="bloco2">
+    <p>Segunda div do footer</p>
+  </div>
+  <div class="bloco-footer" id="bloco3">
+    <p>Terceira div do footer</p>
+  </div>
 </footer>
 
 <script>
-  // 1. MODIFICAR O CSS E CENTRALIZAR ELEMENTOS VIA JS
-  document.body.style.backgroundColor = "#13072e";
-  document.body.style.color = "#e0aaff";
+  // 1. MODIFICAR O CSS, TROCAR COR DE FUNDO E CENTRALIZAR ELEMENTOS (EXCLUSIVO VIA JS)
+  document.body.style.backgroundColor = "#0b132b"; // Azul-noite profundo
+  document.body.style.color = "#e0fbfc"; // Branco-azulado suave
   document.body.style.textAlign = "center";
 
   const header = document.querySelector("header");
-  header.style.backgroundColor = "#240046";
-  header.style.color = "#ff9e00";
+  header.style.backgroundColor = "#1c2541"; // Azul-marinho escuro
+  header.style.color = "#5bc0be"; // Azul-turquesa claro
 
   const nav = document.querySelector("nav");
-  nav.style.backgroundColor = "#3c096c";
-  nav.querySelectorAll("a").forEach(a => {
-    a.style.color = "#ff9e00";
-    a.style.margin = "0 10px";
+  nav.style.backgroundColor = "#3a506b"; // Azul-ardósia
+  nav.querySelectorAll("a").forEach(link => {
+    link.style.color = "#e0fbfc";
+    link.style.margin = "0 15px";
+    link.style.textDecoration = "none";
+    link.style.fontWeight = "bold";
   });
 
+  // Selecionar o elemento main e centralizar conteúdo
   const main = document.getElementById("conteudo");
-  main.style.backgroundColor = "#240046";
-  main.style.maxWidth = "700px";
+  main.style.backgroundColor = "#1c2541";
+  main.style.maxWidth = "750px";
   main.style.margin = "30px auto";
   main.style.padding = "30px";
-  main.style.borderRadius = "20px";
+  main.style.borderRadius = "15px";
+  main.style.border = "2px solid #3a506b";
   main.style.display = "flex";
   main.style.flexDirection = "column";
   main.style.alignItems = "center";
 
-  // 2. CRIAR TÍTULO (H1)
+  // 2. CRIAR UM TÍTULO (H1)
   const titulo = document.createElement("h1");
   titulo.textContent = "Exploração do Sistema Solar";
-  titulo.style.color = "#ff9e00";
+  titulo.style.color = "#6fffe9"; // Ciano brilhante
   main.appendChild(titulo);
 
-  // 3. CRIAR PARÁGRAFOS (P)
-  const p1 = document.createElement("p");
-  p1.textContent = "O nosso sistema solar é composto por oito planetas que orbitam em torno de uma estrela central: o Sol.";
-  main.appendChild(p1);
+  // 3. CRIAR ALGUNS PARÁGRAFOS (P)
+  const paragrafo1 = document.createElement("p");
+  paragrafo1.textContent = "O nosso sistema solar é composto por oito planetas que orbitam em torno de uma estrela central: o Sol.";
+  paragrafo1.style.maxWidth = "600px";
+  paragrafo1.style.lineHeight = "1.6";
+  main.appendChild(paragrafo1);
 
-  const p2 = document.createElement("p");
-  p2.textContent = "Desde os planetas rochosos mais próximos até aos gigantes gasosos exteriores, cada mundo possui características únicas.";
-  main.appendChild(p2);
+  const paragrafo2 = document.createElement("p");
+  paragrafo2.textContent = "Desde os planetas rochosos mais próximos até aos gigantes gasosos exteriores, cada mundo possui características atmosféricas e geológicas únicas.";
+  paragrafo2.style.maxWidth = "600px";
+  paragrafo2.style.lineHeight = "1.6";
+  main.appendChild(paragrafo2);
 
-  // 4. CRIAR IMAGEM (IMG)
-  const img = document.createElement("img");
-  img.src = "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500&auto=format&fit=crop";
-  img.alt = "Planeta Terra visto do espaço";
-  img.style.width = "300px";
-  img.style.borderRadius = "50%";
-  img.style.border = "3px solid #ff9e00";
-  img.style.margin = "20px 0";
-  main.appendChild(img);
+  // 4. CRIAR UMA IMAGEM (IMG)
+  const imagem = document.createElement("img");
+  imagem.src = "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500&auto=format&fit=crop";
+  imagem.alt = "Planeta Terra visto do espaço com luzes azuis";
+  imagem.style.width = "300px";
+  imagem.style.height = "300px";
+  imagem.style.objectFit = "cover";
+  imagem.style.borderRadius = "50%";
+  imagem.style.border = "4px solid #5bc0be";
+  imagem.style.margin = "20px 0";
+  main.appendChild(imagem);
 
-  // 5. CRIAR LISTA ORDENADA (OL)
+  // 5. CRIAR UMA LISTA ORDENADA (OL)
   const lista = document.createElement("ol");
   lista.style.textAlign = "left";
   lista.style.color = "#ffffff";
+  lista.style.lineHeight = "1.8";
 
-  const planetas = ["Mercúrio", "Vénus", "Terra", "Marte"];
+  const planetas = [
+    "Mercúrio (o mais próximo do Sol)",
+    "Vénus (o planeta mais quente)",
+    "Terra (o nosso planeta azul)",
+    "Marte (o planeta vermelho)"
+  ];
+
   planetas.forEach(planeta => {
-    const li = document.createElement("li");
-    li.textContent = planeta;
-    lista.appendChild(li);
+    const item = document.createElement("li");
+    item.textContent = planeta;
+    lista.appendChild(item);
   });
   main.appendChild(lista);
 
-  // Centralizar e estilizar o footer
+  // 6. ESTILIZAR E CENTRALIZAR O FOOTER EM TONS DE AZUL
   const footer = document.querySelector("footer");
-  footer.style.backgroundColor = "#10002b";
+  footer.style.backgroundColor = "#0b132b";
+  footer.style.borderTop = "2px solid #3a506b";
   footer.style.display = "flex";
   footer.style.justifyContent = "center";
   footer.style.flexWrap = "wrap";
 
-  document.getElementById("bloco1").style.backgroundColor = "#5a189a";
-  document.getElementById("bloco2").style.backgroundColor = "#7b2cbf";
-  document.getElementById("bloco3").style.backgroundColor = "#9d4edd";
+  const bloco1 = document.getElementById("bloco1");
+  bloco1.style.backgroundColor = "#1d3557";
+  bloco1.style.color = "#ffffff";
+  bloco1.style.borderRadius = "8px";
+
+  const bloco2 = document.getElementById("bloco2");
+  bloco2.style.backgroundColor = "#457b9d";
+  bloco2.style.color = "#ffffff";
+  bloco2.style.borderRadius = "8px";
+
+  const bloco3 = document.getElementById("bloco3");
+  bloco3.style.backgroundColor = "#2b6cb0";
+  bloco3.style.color = "#ffffff";
+  bloco3.style.borderRadius = "8px";
 </script>
 </body>
 </html>
