@@ -1,1 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Astronomia</title>
+<style>
+body { margin: 0; font-family: Arial, sans-serif; }
+header { background-color: lightblue; padding: 20px; }
+nav { background-color: lightgray; padding: 15px; }
+main { background-color: white; padding: 20px; min-height: 200px; }
+footer { background-color: gray; padding: 20px; }
+.bloco-footer { padding: 15px; margin: 10px; }
+#bloco1 { background-color: lightcoral; }
+#bloco2 { background-color: lightgreen; }
+#bloco3 { background-color: lightyellow; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Meu Site</h1>
+</header>
+<nav>
+  <a href="#">Início</a>
+  <a href="#">Sobre</a>
+  <a href="#">Contato</a>
+</nav>
+<main id="conteudo">
+  <!-- O JavaScript criará os elementos aqui -->
+</main>
+<footer>
+  <div class="bloco-footer" id="bloco1"><p>Primeira div do footer</p></div>
+  <div class="bloco-footer" id="bloco2"><p>Segunda div do footer</p></div>
+  <div class="bloco-footer" id="bloco3"><p>Terceira div do footer</p></div>
+</footer>
 
+<script>
+  // 1. MODIFICAR O CSS E CENTRALIZAR ELEMENTOS VIA JS
+  document.body.style.backgroundColor = "#13072e";
+  document.body.style.color = "#e0aaff";
+  document.body.style.textAlign = "center";
+
+  const header = document.querySelector("header");
+  header.style.backgroundColor = "#240046";
+  header.style.color = "#ff9e00";
+
+  const nav = document.querySelector("nav");
+  nav.style.backgroundColor = "#3c096c";
+  nav.querySelectorAll("a").forEach(a => {
+    a.style.color = "#ff9e00";
+    a.style.margin = "0 10px";
+  });
+
+  const main = document.getElementById("conteudo");
+  main.style.backgroundColor = "#240046";
+  main.style.maxWidth = "700px";
+  main.style.margin = "30px auto";
+  main.style.padding = "30px";
+  main.style.borderRadius = "20px";
+  main.style.display = "flex";
+  main.style.flexDirection = "column";
+  main.style.alignItems = "center";
+
+  // 2. CRIAR TÍTULO (H1)
+  const titulo = document.createElement("h1");
+  titulo.textContent = "Exploração do Sistema Solar";
+  titulo.style.color = "#ff9e00";
+  main.appendChild(titulo);
+
+  // 3. CRIAR PARÁGRAFOS (P)
+  const p1 = document.createElement("p");
+  p1.textContent = "O nosso sistema solar é composto por oito planetas que orbitam em torno de uma estrela central: o Sol.";
+  main.appendChild(p1);
+
+  const p2 = document.createElement("p");
+  p2.textContent = "Desde os planetas rochosos mais próximos até aos gigantes gasosos exteriores, cada mundo possui características únicas.";
+  main.appendChild(p2);
+
+  // 4. CRIAR IMAGEM (IMG)
+  const img = document.createElement("img");
+  img.src = "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500&auto=format&fit=crop";
+  img.alt = "Planeta Terra visto do espaço";
+  img.style.width = "300px";
+  img.style.borderRadius = "50%";
+  img.style.border = "3px solid #ff9e00";
+  img.style.margin = "20px 0";
+  main.appendChild(img);
+
+  // 5. CRIAR LISTA ORDENADA (OL)
+  const lista = document.createElement("ol");
+  lista.style.textAlign = "left";
+  lista.style.color = "#ffffff";
+
+  const planetas = ["Mercúrio", "Vénus", "Terra", "Marte"];
+  planetas.forEach(planeta => {
+    const li = document.createElement("li");
+    li.textContent = planeta;
+    lista.appendChild(li);
+  });
+  main.appendChild(lista);
+
+  // Centralizar e estilizar o footer
+  const footer = document.querySelector("footer");
+  footer.style.backgroundColor = "#10002b";
+  footer.style.display = "flex";
+  footer.style.justifyContent = "center";
+  footer.style.flexWrap = "wrap";
+
+  document.getElementById("bloco1").style.backgroundColor = "#5a189a";
+  document.getElementById("bloco2").style.backgroundColor = "#7b2cbf";
+  document.getElementById("bloco3").style.backgroundColor = "#9d4edd";
+</script>
+</body>
+</html>
